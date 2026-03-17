@@ -102,4 +102,4 @@ Business Applications with LLMs – RAG Project
 ## 👤 Author
 
 Aayush Dalal  
-MS Data Science
+MS Data Science / Machine Learning
