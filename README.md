@@ -68,13 +68,13 @@ This allows the assistant to provide reliable and grounded responses.
 
 ## 🚀 How to Run
 
-Clone the repository
+1. Clone the repository
 
 git clone https://github.com/aad6383/MedicalAssistant.git
 
-Open the Notebook in Google Colab
+2. Open the Notebook in Google Colab
 
-Run each Cell in the Notebook
+3. Run each Cell in the Notebook
 
 ---
 
